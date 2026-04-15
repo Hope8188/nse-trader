@@ -1,0 +1,21 @@
+# System
+__pycache__/
+*.pyc
+.DS_Store
+
+# Database (exclude large file)
+nse_os.db
+
+# Results
+*.png
+ultimate_backtest_results.csv
+truthful_backtest_results.csv
+backtest_results.csv
+forensic_trade_log.csv
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
